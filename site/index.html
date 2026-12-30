@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Smalltalk: video calls on your own server</title>
+    <meta name="description" content="Voice and video calls in the browser, on your own server. One command installs it, people join by a link. Free for personal and business use.">
+    <link rel="canonical" href="https://smalltalk-calls.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Smalltalk: video calls on your own server">
+    <meta property="og:description" content="One command installs it, people join by a link. Free for personal and business use.">
+    <meta property="og:url" content="https://smalltalk-calls.github.io/">
+    <meta property="og:image" content="https://smalltalk-calls.github.io/images/preview.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div class="stripes" aria-hidden="true"><i style="--h:53%"></i><i style="--h:80%"></i><i style="--h:82%"></i><i style="--h:61%"></i><i style="--h:27%"></i><i style="--h:42%"></i><i style="--h:63%"></i><i style="--h:66%"></i><i style="--h:51%"></i><i style="--h:26%"></i><i style="--h:33%"></i><i style="--h:47%"></i><i style="--h:52%"></i><i style="--h:47%"></i><i style="--h:28%"></i><i style="--h:34%"></i><i style="--h:58%"></i><i style="--h:69%"></i><i style="--h:61%"></i><i style="--h:34%"></i><i style="--h:38%"></i><i style="--h:71%"></i><i style="--h:87%"></i><i style="--h:76%"></i></div>
+        <header class="top">
+          <a class="logo" href="./"><img src="favicon.svg" width="30" height="30" alt="">smalltalk</a>
+          <nav aria-label="Main">
+            <a href="#load">Load</a>
+            <a href="https://github.com/smalltalk-calls/smalltalk">GitHub</a>
+            <a class="button" href="#install">Install</a>
+          </nav>
+        </header>
+        <h1>Video calls on&nbsp;your own server</h1>
+        <p class="lead">Smalltalk is one 11&nbsp;MB download with the site, the calls and the database inside. Run one command, send a link, talk.</p>
+        <div class="command">
+          <code id="command">curl -fsSL https://github.com/smalltalk-calls/smalltalk/releases/latest/download/get-smalltalk.sh | sudo sh</code>
+          <button type="button" data-copy="command">Copy</button>
+        </div>
+        <p class="note">For Linux, with Docker or systemd. <a href="https://github.com/smalltalk-calls/smalltalk/blob/main/LICENSE">Free for personal and business use</a></p>
+        <div class="window">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>talk.example.com/city-bikes</span></div>
+          <picture>
+            <source srcset="images/call-dark.avif" type="image/avif" media="(prefers-color-scheme: dark)">
+            <source srcset="images/call-light.avif" type="image/avif">
+            <img src="images/call-light.jpg" width="2880" height="1540" alt="A call of five people: a shared screen with a chart, four cameras, one person without a camera, and the chat">
+          </picture>
+        </div>
+      </section>
+
+      <section class="talk">
+        <h2>Made for the talk itself</h2>
+        <div class="cards">
+          <article class="wide net">
+            <div class="scene" aria-hidden="true"><svg viewBox="0 0 560 160"><rect class="gap" x="230" y="0" width="150" height="160" rx="10"/><path class="video" d="M80 22h128c22 0 18 44 40 44h114c22 0 18-44 40-44h154"/><path class="voice" d="M80 124q8 26 17 0q8 -26 17 0q8 26 17 0q8 -26 17 0q8 26 17 0q8 -26 17 0q8 26 17 0q8 -26 17 0q8 26 17 0q8 -26 17 0q8 26 17 0q8 -26 17 0q8 26 17 0q8 -26 17 0q8 26 17 0q8 -26 17 0q8 26 17 0q8 -26 17 0q8 26 17 0q8 -26 17 0q8 26 17 0q8 -26 17 0q8 26 17 0q8 -26 17 0q8 26 17 0q8 -26 17 0q8 26 17 0q8 -26 17 0"/></svg><span class="k video-k">Video</span><span class="k voice-k">Voice</span></div>
+            <h3>The voice comes first</h3>
+            <p>On a weak network the video gets worse, and the voice goes on. After a break the call comes back by itself.</p>
+          </article>
+          <article class="noise">
+            <div class="scene" aria-hidden="true"><div class="wave rough"><i style="--h:25%"></i><i style="--h:72%"></i><i style="--h:49%"></i><i style="--h:26%"></i><i style="--h:73%"></i><i style="--h:50%"></i><i style="--h:27%"></i><i style="--h:74%"></i><i style="--h:51%"></i><i style="--h:28%"></i><i style="--h:75%"></i><i style="--h:52%"></i><i style="--h:29%"></i><i style="--h:76%"></i><i style="--h:53%"></i><i style="--h:30%"></i><i style="--h:77%"></i><i style="--h:54%"></i><i style="--h:31%"></i><i style="--h:78%"></i><i style="--h:55%"></i><i style="--h:32%"></i></div><div class="wave"><i style="--h:72%"></i><i style="--h:52%"></i><i style="--h:92%"></i><i style="--h:37%"></i><i style="--h:82%"></i><i style="--h:76%"></i><i style="--h:47%"></i><i style="--h:92%"></i><i style="--h:42%"></i></div></div>
+            <h3>No keyboard, no fan</h3>
+            <p>Strong noise suppression works in the browser and does not load the server.</p>
+          </article>
+          <article class="volume">
+            <div class="scene"><label><span>Daniel</span><output>140%</output><input id="volume" type="range" min="0" max="250" step="5" value="140"></label></div>
+            <h3>Each person at the right volume</h3>
+            <p>From 0 to 250%, remembered for the next call.</p>
+          </article>
+          <article class="chat">
+            <div class="scene" aria-hidden="true"><div class="doc"><i></i><i></i><i></i><i></i></div><div class="float"><b>Amara</b><span>38% more rides, wow</span><b>You</b><span>Is the grey line last year?</span></div></div>
+            <h3>The chat stays in sight</h3>
+            <p>It opens in a small window over a game or a document.</p>
+          </article>
+          <article class="sound">
+            <div class="scene" aria-hidden="true"><svg viewBox="0 0 240 130"><rect x="40" y="8" width="160" height="96" rx="12"/><path d="M95 124h50M120 104v20"/><path class="play" d="M108 38v36l30-18z"/><path d="M22 38q-10 18 0 36M218 38q10 18 0 36"/></svg></div>
+            <h3>The screen with its sound</h3>
+            <p>Show the whole screen or one window. The sound of the computer works in Chrome and Edge.</p>
+          </article>
+          <article class="wide telegram">
+            <div class="scene" aria-hidden="true"><div class="bubble mine">/meeting</div><div class="bubble">The call is on<span>Join</span></div></div>
+            <h3>Calls from Telegram</h3>
+            <p>Send <code>/meeting</code> to a chat, and the bot answers with a button to join.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="load" class="load">
+        <h2><span><b>200</b> people on calls</span> <span><b class="hot">209&nbsp;MB</b> of memory</span></h2>
+        <table>
+          <thead><tr><th scope="col">Call</th><th scope="col">Memory</th><th scope="col">Upload</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Nobody is calling</th><td class="bar-cell" style="--share:3%">12 MB</td><td>–</td></tr>
+            <tr><th scope="row">50 people <span>voice</span></th><td class="bar-cell" style="--share:13%">61 MB</td><td>14 Mbit/s</td></tr>
+            <tr><th scope="row">100 people <span>voice, 10 rooms</span></th><td class="bar-cell" style="--share:23%">108 MB</td><td>26 Mbit/s</td></tr>
+            <tr class="key"><th scope="row">200 people <span>voice, 20 rooms</span></th><td class="bar-cell" style="--share:45%">209 MB</td><td>53 Mbit/s</td></tr>
+            <tr><th scope="row">4 people <span>with cameras</span></th><td class="bar-cell" style="--share:6%">29 MB</td><td>7 Mbit/s</td></tr>
+            <tr><th scope="row">20 people <span>with cameras</span></th><td class="bar-cell" style="--share:41%">192 MB</td><td>70 Mbit/s</td></tr>
+            <tr><th scope="row">50 people <span>with cameras</span></th><td class="bar-cell" style="--share:100%">464 MB</td><td>173 Mbit/s</td></tr>
+          </tbody>
+        </table>
+        <details>
+          <summary>How it was measured</summary>
+          <p class="note">Memory as <code>docker stats</code> shows it, after everybody has joined; without calls, about five minutes after the start, 25&nbsp;MB before that. It may also count the file of the program, up to 18&nbsp;MB more. Smalltalk v0.1.2 in Docker, limited to one core of an Apple M4 Pro and 512&nbsp;MB of memory (1&nbsp;GB for 50 cameras). Simulated participants on a local network, three people speaking at a time in each room. Each person receives up to 16 cameras at once. Real results depend on the server and the network.</p>
+        </details>
+      </section>
+
+      <section class="join">
+        <div>
+          <h2>Joining is a link and a name</h2>
+          <p class="lead">No app, no account. Any address is a room: open <code>/friends</code> on your server, and your friends will find you there.</p>
+          <p class="address" aria-hidden="true">talk.example.com<b>/friends</b></p>
+        </div>
+        <div class="phone">
+          <picture>
+            <source srcset="images/join-dark.avif" type="image/avif" media="(prefers-color-scheme: dark)">
+            <source srcset="images/join-light.avif" type="image/avif">
+            <img src="images/join-light.jpg" width="1170" height="2340" loading="lazy" alt="The page before a call on a phone: a name, a microphone and the button Join">
+          </picture>
+        </div>
+      </section>
+
+      <section class="rules">
+        <div class="split">
+          <div>
+            <h2>You set the rules</h2>
+            <p class="lead">The admin panel is part of the program. A feature you turn off disappears from the app.</p>
+          </div>
+          <div class="window">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>talk.example.com/admin</span></div>
+          <picture>
+            <source srcset="images/admin-dark.avif" type="image/avif" media="(prefers-color-scheme: dark)">
+            <source srcset="images/admin-light.avif" type="image/avif">
+            <img src="images/admin-light.jpg" width="1620" height="1060" loading="lazy" alt="The admin panel with switches: text chat, noise suppression, login with an account, camera">
+          </picture>
+        </div>
+        </div>
+        <dl>
+          <div><dt>Open to all or by account</dt><dd>With accounts on, guests come by an invitation, and the owner of the room can let in each of them.</dd></div>
+          <div><dt>One port</dt><dd>The site, the voice and the video go through 443. With a domain, the certificate comes from Let’s Encrypt.</dd></div>
+          <div><dt>Behind your proxy</dt><dd>nginx, Caddy, Traefik. Voice can have a port of its own.</dd></div>
+          <div><dt>It finds what is closed</dt><dd>A check in the panel sends sound along every path and shows where it stops.</dd></div>
+        </dl>
+      </section>
+
+      <section id="install" class="install">
+        <div class="split">
+          <div>
+            <h2>Installed in a few questions</h2>
+            <p class="lead">Docker or systemd, a domain, a port. The last lines are all you need to start.</p>
+            <p>Run the same command later to update, reinstall or remove. An update makes a backup first, and returns the previous version if the new one does not start.</p>
+            <table class="needs">
+              <thead><tr><th scope="col">Server</th><th scope="col">Voice, small video calls</th><th scope="col">Video, up to 50 people</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Memory</th><td>512 MB</td><td>1 GB</td></tr>
+                <tr><th scope="row">Processor</th><td>1 core</td><td>2 cores</td></tr>
+                <tr><th scope="row">Upload</th><td>10 Mbit/s</td><td>200 Mbit/s</td></tr>
+              </tbody>
+            </table>
+            <p class="note">Linux on amd64 or arm64. The number of cores is an estimate.</p>
+          </div>
+          <pre class="terminal" aria-label="What the installer prints"><code><b class="c">Smalltalk</b> installer
+
+<i class="g">✓</i> Linux, amd64, Docker 28.3.3
+
+<b>How will people open it?</b>
+  <i class="c">1</i>  By a domain name
+  <i class="c">2</i>  By a public IP address
+  <i class="c">3</i>  Through a reverse proxy
+  <i class="c">4</i>  In a local network
+<i class="c">›</i> Choose <s>[1]</s>: 1
+<i class="c">›</i> Domain: talk.example.com
+
+<i class="g">✓</i> Downloading Smalltalk
+<i class="g">✓</i> Downloading the image
+<i class="g">✓</i> Starting Smalltalk
+
+<i class="g line"></i>
+<b>Smalltalk is ready</b>
+
+<s>Open</s>       <b class="c">https://talk.example.com</b>
+<s>Admin</s>      <i class="c">https://talk.example.com/admin</i>
+<s>Login</s>      admin
+<s>Password</s>   <b>••••••••••••••••••••</b>
+<i class="g line"></i></code></pre>
+        </div>
+        <div class="command">
+          <code id="again">curl -fsSL https://github.com/smalltalk-calls/smalltalk/releases/latest/download/get-smalltalk.sh | sudo sh</code>
+          <button type="button" data-copy="again">Copy</button>
+        </div>
+        <p class="note">Compose, <code>docker run</code> and every setting are in the <a href="https://github.com/smalltalk-calls/smalltalk#manual-installation">guide on GitHub</a>.</p>
+        <footer>
+          <span class="logo"><img src="favicon.svg" width="30" height="30" alt="">smalltalk</span>
+          <nav aria-label="More">
+            <a href="https://github.com/smalltalk-calls/smalltalk#readme">Guide</a>
+            <a href="https://github.com/smalltalk-calls/smalltalk/releases">Releases</a>
+            <a href="https://github.com/smalltalk-calls/smalltalk/blob/main/LICENSE">License</a>
+          </nav>
+          <p class="note">By downloading or using Smalltalk, you agree to the license.</p>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
